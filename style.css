@@ -1,0 +1,104 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #d9e7ea;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+
+.form-container {
+    width: 500px;
+    background: white;
+    padding: 25px 35px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.15);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #00897b;
+    font-size: 24px;
+}
+
+form .row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.group.full {
+    flex: 100%;
+}
+
+label {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 7px;
+    font-size: 14px;
+}
+
+.inline label {
+    margin-right: 15px;
+    font-size: 14px;
+}
+
+.inline input {
+    margin-right: 5px;
+}
+
+.income-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.income-box input[type="range"] {
+    flex: 1;
+}
+
+.income-value {
+    width: 45px;
+    text-align: right;
+    background: #e0f2f1;
+    padding: 3px 8px;
+    border-radius: 4px;
+    color: #00897b;
+    font-weight: bold;
+}
+
+.file-input {
+    padding: 5px;
+}
+
+.submit {
+    width: 100px;
+    padding: 10px;
+    background: #00a88f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 10px;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+}
+
+.submit:hover {
+    background: #00987f;
+}
